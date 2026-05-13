@@ -4,17 +4,68 @@
         <meta charset="UTF-8">
         <title>AboutMe2</title>
     </head>
+    <style>
+        body { 
+            background-color: aliceblue;
+            border: 1px solid black;
+        }
+        
+        #hello { 
+            font-family: '휴먼편지체';
+            font-size: 1em;
+            text-indent: 1em;
+        }
+
+        h1 {
+            color: brown;
+            text-align: center;   
+        }
+
+        h2 {
+            color: blue;
+            text-shadow:1px 1px black;
+        }
+        
+        a {
+           text-decoration: none;
+        }
+
+        #main {
+            border: 1px dotted black;
+            font-family: '휴먼편지체';
+            font-size: 1em;
+            text-indent: 1em;
+        }
+        
+        #main2 {
+            font-family: '휴먼편지체';
+            font-size: 1em;
+            text-indent: 1em;
+        }
+
+        footer {
+            border-radius: 10px;
+            background-color: orange;
+            font-family: '휴먼편지체';
+            font-size: 1em;
+            text-indent: 1em;
+        }
+
+        </style>
+
     <body>
         <header>
-            <h3>AboutMe</h3>
+            <h1>AboutMe</h1>
             <hr>
+            <div id="hello">
             안녕하세요 제 이름은 장상원입니다.
+            </div>
             </header>
 
         <nav>
             <div>
-                목차
-                <ul>
+                <h2>목차</h2>
+                <ul id="main">
                     <li><a href="#interested">관심분야</a></li>
                     <li><a href="#hobby">취미활동</a></li>
                     <li><a href="#timetable">강의시간표</a></li>
@@ -23,8 +74,9 @@
         </nav>
         <section>
         <article id="interested">
-            <h5>관심분야</h5>
+            <h2>관심분야</h2>
             <hr>
+            <div id="main2">
             <ul>
                 <li>언어
                     <ul>
@@ -54,10 +106,11 @@
                     </ul>
                 </li>
             </ul>
+            </div>
         </article>
 
         <article id="hobby">
-            <h5>취미활동</h5>
+            <h2>취미활동</h2>
             <hr>
             <table border="1">
                 <tbody>
@@ -76,7 +129,7 @@
         </article>
 
         <article id="timetable">
-            <h5>강의시간표</h5>
+            <h2>강의시간표</h2>
             <hr>
             <table border="1">
                 <thead>
