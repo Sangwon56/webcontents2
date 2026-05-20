@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>animation</title>
+        <style>
+            @keyframes r1 {
+                0% {transform: rotate(0deg);}
+                50% {transform: rotate(-90deg);}
+                100% {transform: rotate(90deg);}
+                
+            }
+            #sponge {
+                display: block;
+                animation: r1 1s  infinite;
+                transform-origin: center center;
+            }
+        </style>
+    </head>
+    <body>
+        <h3>어지러워요</h3>
+        <hr>
+        <div id="sponge">
+            <img src="media/sponge.jpg" width="100%">
+        </div>
+    </body>
+</html>

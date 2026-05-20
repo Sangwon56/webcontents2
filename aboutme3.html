@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>AboutMe3</title>
+    </head>
+    <style>
+        html, body { 
+            padding: 0px;
+            margin: 0px;
+            height: 100%;
+        }
+        
+        header {
+            height: 10%;
+            background: yellow;
+            overflow: hidden;
+            border-bottom: 1px solid black;
+        }
+
+        nav {
+            width: 20%;
+            height: 82%;
+            background: orange;
+            float: left;
+            overflow: hidden;
+        }
+
+        section {
+            width: 80%;
+            height: 82%;
+            background: lightblue;
+            float: left;
+            overflow: hidden;
+        }
+
+        footer {
+            height: 8%;
+            background: plum;
+            clear: left;
+            overflow: hidden;
+            font-family: '휴먼편지체';
+            font-size: 1em;
+        }
+
+        #hello { 
+            font-family: '휴먼편지체';
+            font-size: 1em;
+            text-indent: 1em;
+        }
+
+        h1 {
+            color: brown;
+            text-align: center;   
+            font-size: 1em;
+        }
+
+        h2 {
+            color: blue;
+            text-shadow:1px 1px black;
+             font-size: 1em;
+        }
+        
+        a {
+           text-decoration: none;
+        }
+
+        #main {
+            border: 1px dotted black;
+            font-family: '휴먼편지체';
+            font-size: 1em;
+            text-indent: 1em;
+        }
+        
+        #main2 {
+            font-family: '휴먼편지체';
+            font-size: 1em;
+        }
+
+        table {
+            border-collapse: collapse;
+        }
+
+        thead th {
+            background-color: lightyellow;
+        }
+        th {
+            background-color: lightgray;
+        }
+
+        td {
+            text-align: center;
+        }
+
+        tbody tr:nth-child(even) {
+                background: white;
+            }
+
+        #time {
+            background-color: lightyellow;
+
+        }
+
+        #major {
+            background-color: lightcoral;
+        }
+
+        #etc {
+            background-color: lightslategray;
+        }
+        </style>
+
+    <body>
+        <header>
+            <h1>AboutMe</h1>
+            <div id="hello">
+            안녕하세요 제 이름은 장상원입니다.
+            </div>
+            </header>
+
+        <nav>
+            <div>
+                <h2>목차</h2>
+                <ul id="main">
+                    <li><a href="#interested">관심분야</a></li>
+                    <li><a href="#hobby">취미활동</a></li>
+                    <li><a href="#timetable">강의시간표</a></li>
+                </ul>
+            </div>
+        </nav>
+        <section>
+        <article id="interested">
+            <h2>관심분야</h2>
+            <hr>
+            <div id="main2">
+            <ul>
+                <li>언어
+                    <ul>
+                        <li>C
+                        <li>JAVA
+                        <li>Python
+                    </ul>
+                </li>
+            </ul>
+
+            <ul>
+                <li>헬스
+                    <ul>
+                        <li>식단방법
+                        <li>운동방법
+                        <li>피로관리방법
+                    </ul>
+                </li>
+            </ul>
+
+            <ul>
+                <li>취업
+                    <ul>
+                        <li>취업분야
+                        <li>준비방법
+                        <li>성공사례
+                    </ul>
+                </li>
+            </ul>
+            </div>
+        </article>
+
+        <article id="hobby">
+            <h2>취미활동</h2>
+            <hr>
+            <table border="1">
+                <tbody>
+                    <tr>
+                        <td><img src="media/exercise.jpg" width="200"></td>
+                        <td><img src="media/game.jpg" width="200"></td>
+                        <td><img src="media/youtube.jpg" width="200"></td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <td>운동</td><td>게임</td><td>유튜브 시청</td>
+                    </tr>
+                </tfoot>
+            </table>
+        </article>
+
+        <article id="timetable">
+            <h2>강의시간표</h2>
+            <hr>
+            <table border="1">
+                <thead>
+                    <tr>
+                        <th style="text-align: center;">구분</th><th>월</th><th>화</th><th>수</th><th>목</th><th>금</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td  id="time">09</td><td></td><td></td><td></td><td></td><td rowspan="3" id="etc">AI,인간,그리고사회<br>(801/사b202)</td>
+                    </tr>
+                    <tr>
+                        <td  id="time">10</td><td></td><td rowspan="3" id="major">컴퓨터 과학개론<br>(103/공학608)</td><td></td><td></td>
+                    </tr>
+                    <tr>
+                        <td  id="time">11</td><td></td><td></td><td></td>
+                    </tr>
+                    <tr>
+                        <td  id="time">12</td><td></td><td></td><td></td><td></td>
+                    </tr>
+                    <tr>
+                        <td  id="time">13</td><td rowspan="4" id="major">데이터 통신<br>(104/공학614)</td><td></td><td></td><td></td><td></td>
+                    </tr>
+                    <tr>
+                        <td  id="time">14</td><td></td><td rowspan="3" id="major">인터넷 콘텐츠<br>(102/공학603)</td><td rowspan="2" id="major">디자인씽킹<br>(101/예체능215)</td><td rowspan="2" id="etc">대인관계능력<br>(801/사b101)</td>
+                    </tr>
+                    <tr>
+                        <td  id="time">15</td><td></td>
+                    </tr>
+                    <tr>
+                        <td  id="time">16</td><td></td><td></td><td rowspan="2" id="etc">조직이해능력<br>(801/사b202)</td>
+                    </tr>
+                    <tr>
+                        <td  id="time">17</td><td></td><td></td><td></td><td></td>
+                    </tr>
+                    <tr>
+                        <td s id="time">18</td><td></td><td></td><td></td><td></td><td></td>
+                    </tr>
+                </tbody>
+            </table>
+        </article>
+        </section>
+        <footer>
+            <a href="survey.html" target="_blank">설문조사</a><br><br>
+            Copyright 2026 by MYONGJI COLLEGE
+        </footer>
+    </body>
+</html>
